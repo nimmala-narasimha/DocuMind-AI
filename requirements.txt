@@ -1,0 +1,13 @@
+
+streamlit
+pymupdf
+python-docx
+pandas
+plotly
+python-dotenv
+sentence-transformers
+faiss-cpu
+langchain
+langchain-openai
+langchain-huggingface
+langchain-text-splitters
