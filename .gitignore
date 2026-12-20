@@ -18,3 +18,5 @@ OllamaSetup.exe
 .ollama/
 OllamaSetup.exe
 .vscode/
+
+app_backup.py
