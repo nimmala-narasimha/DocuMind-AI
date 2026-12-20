@@ -120,3 +120,7 @@ The objective of DocuMind AI is to demonstrate practical implementation of Retri
 
 **Python | AI | Backend Development**
 
+
+## Application Screenshot
+
+![DocuMind AI Dashboard](assets/screenshots/documind-dashboard.png)
