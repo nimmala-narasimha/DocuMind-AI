@@ -63,8 +63,7 @@ Streamlit Chat Interface
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd DocuMind-AI
+git clone https://github.com/nimmala-narasimha/DocuMind-AI.git
 ```
 
 ### 2. Create a virtual environment
